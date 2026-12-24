@@ -1,7 +1,6 @@
 {
-  "itemGroup.gaiaslamps": "Example Mod Tab",
-  "block.gaiaslamps.example_block": "Example Block",
-  "item.gaiaslamps.example_item": "Example Item",
+  "itemGroup.gaiaslamps": "Gaia's Lamps",
+  "block.gaiaslamps.oak_lamp": "Oak Lamp",
 
   "gaiaslamps.configuration.title": "Gaia's Lamps Configs",
   "gaiaslamps.configuration.section.gaiaslamps.common.toml": "Gaia's Lamps Configs",
