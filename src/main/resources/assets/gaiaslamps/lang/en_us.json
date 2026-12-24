@@ -1,0 +1,13 @@
+{
+  "itemGroup.gaiaslamps": "Example Mod Tab",
+  "block.gaiaslamps.example_block": "Example Block",
+  "item.gaiaslamps.example_item": "Example Item",
+
+  "gaiaslamps.configuration.title": "Gaia's Lamps Configs",
+  "gaiaslamps.configuration.section.gaiaslamps.common.toml": "Gaia's Lamps Configs",
+  "gaiaslamps.configuration.section.gaiaslamps.common.toml.title": "Gaia's Lamps Configs",
+  "gaiaslamps.configuration.items": "Item List",
+  "gaiaslamps.configuration.logDirtBlock": "Log Dirt Block",
+  "gaiaslamps.configuration.magicNumberIntroduction": "Magic Number Text",
+  "gaiaslamps.configuration.magicNumber": "Magic Number"
+}
