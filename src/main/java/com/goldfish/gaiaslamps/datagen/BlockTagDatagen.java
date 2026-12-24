@@ -18,7 +18,9 @@ public class BlockTagDatagen extends BlockTagsProvider {
 
     @Override
     protected void addTags(Provider arg0) {
-        this.tag(net.minecraft.tags.BlockTags.MINEABLE_WITH_AXE).add(GaiasLamps.OAK_LAMP.get());
+        this.tag(net.minecraft.tags.BlockTags.MINEABLE_WITH_AXE).add(
+            GaiasLamps.OAK_LAMP.get()
+        );
     }
     
 }
