@@ -1,6 +1,7 @@
 {
   "itemGroup.gaiaslamps": "Gaia's Lamps",
   "block.gaiaslamps.oak_lamp": "Oak Lamp",
+  "block.gaiaslamps.birch_lamp": "Birch Lamp",
 
   "gaiaslamps.configuration.title": "Gaia's Lamps Configs",
   "gaiaslamps.configuration.section.gaiaslamps.common.toml": "Gaia's Lamps Configs",

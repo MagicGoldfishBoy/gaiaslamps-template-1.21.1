@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "gaiaslamps:example_block"
+          "name": "gaiaslamps:birch_lamp"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "gaiaslamps:blocks/example_block"
+  "random_sequence": "gaiaslamps:blocks/birch_lamp"
 }
