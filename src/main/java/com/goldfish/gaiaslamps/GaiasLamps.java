@@ -45,6 +45,9 @@ public class GaiasLamps {
     public static final DeferredBlock<BirchLamp> BIRCH_LAMP = BLOCKS.register("birch_lamp", () -> new BirchLamp(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.5f).lightLevel((state) -> 15)));
     public static final DeferredItem<BlockItem> BIRCH_LAMP_ITEM = ITEMS.registerSimpleBlockItem("birch_lamp", BIRCH_LAMP);
 
+    public static final DeferredBlock<AcaciaLamp> ACACIA_LAMP = BLOCKS.register("acacia_lamp", () -> new AcaciaLamp(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.5f).lightLevel((state) -> 15)));
+    public static final DeferredItem<BlockItem> ACACIA_LAMP_ITEM = ITEMS.registerSimpleBlockItem("acacia_lamp", ACACIA_LAMP);
+
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MOD_TAB = CREATIVE_MODE_TABS.register("mod_tab", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.gaiaslamps"))
             .withTabsBefore(CreativeModeTabs.COMBAT)
