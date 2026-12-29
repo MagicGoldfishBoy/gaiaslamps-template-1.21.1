@@ -51,6 +51,9 @@ public class GaiasLamps {
     public static final DeferredBlock<CherryLamp> CHERRY_LAMP = BLOCKS.register("cherry_lamp", () -> new CherryLamp(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.5f).lightLevel((state) -> 15)));
     public static final DeferredItem<BlockItem> CHERRY_LAMP_ITEM = ITEMS.registerSimpleBlockItem("cherry_lamp", CHERRY_LAMP);
 
+    public static final DeferredBlock<JungleLamp> JUNGLE_LAMP = BLOCKS.register("jungle_lamp", () -> new JungleLamp(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.5f).lightLevel((state) -> 15)));
+    public static final DeferredItem<BlockItem> JUNGLE_LAMP_ITEM = ITEMS.registerSimpleBlockItem("jungle_lamp", JUNGLE_LAMP);
+
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MOD_TAB = CREATIVE_MODE_TABS.register("mod_tab", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.gaiaslamps"))
             .withTabsBefore(CreativeModeTabs.COMBAT)

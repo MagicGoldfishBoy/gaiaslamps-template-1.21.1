@@ -4,6 +4,7 @@
   "block.gaiaslamps.birch_lamp": "Birch Lamp",
   "block.gaiaslamps.acacia_lamp": "Acacia Lamp",
   "block.gaiaslamps.cherry_lamp": "Cherry Lamp",
+  "block.gaiaslamps.jungle_lamp": "Jungle Lamp",
 
   "gaiaslamps.configuration.title": "Gaia's Lamps Configs",
   "gaiaslamps.configuration.section.gaiaslamps.common.toml": "Gaia's Lamps Configs",

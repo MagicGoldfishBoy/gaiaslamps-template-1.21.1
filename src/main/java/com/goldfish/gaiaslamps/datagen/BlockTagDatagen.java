@@ -23,21 +23,24 @@ public class BlockTagDatagen extends BlockTagsProvider {
             GaiasLamps.OAK_LAMP.get(),
             GaiasLamps.BIRCH_LAMP.get(),
             GaiasLamps.ACACIA_LAMP.get(),
-            GaiasLamps.CHERRY_LAMP.get()
+            GaiasLamps.CHERRY_LAMP.get(),
+            GaiasLamps.JUNGLE_LAMP.get()
         );
 
         this.tag(BlockTags.BAMBOO_PLANTABLE_ON).add(
             GaiasLamps.OAK_LAMP.get(),
             GaiasLamps.BIRCH_LAMP.get(),
             GaiasLamps.ACACIA_LAMP.get(),
-            GaiasLamps.CHERRY_LAMP.get()
+            GaiasLamps.CHERRY_LAMP.get(),
+            GaiasLamps.JUNGLE_LAMP.get()
         );
 
         this.tag(BlockTags.DEAD_BUSH_MAY_PLACE_ON).add(
             GaiasLamps.OAK_LAMP.get(),
             GaiasLamps.BIRCH_LAMP.get(),
             GaiasLamps.ACACIA_LAMP.get(),
-            GaiasLamps.CHERRY_LAMP.get()
+            GaiasLamps.CHERRY_LAMP.get(),
+            GaiasLamps.JUNGLE_LAMP.get()
         );
     }
     
