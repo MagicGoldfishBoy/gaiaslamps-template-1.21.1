@@ -28,13 +28,14 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-// The value here should match an entry in the META-INF/neoforge.mods.toml file
+
 @Mod(GaiasLamps.MODID)
 public class GaiasLamps {
-    // Define mod id in a common place for everything to reference
+
     public static final String MODID = "gaiaslamps";
-    // Directly reference a slf4j logger
+
     public static final Logger LOGGER = LogUtils.getLogger();
+
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(MODID);
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MODID);
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
@@ -53,6 +54,9 @@ public class GaiasLamps {
 
     public static final DeferredBlock<JungleLamp> JUNGLE_LAMP = BLOCKS.register("jungle_lamp", () -> new JungleLamp(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.5f).lightLevel((state) -> 15)));
     public static final DeferredItem<BlockItem> JUNGLE_LAMP_ITEM = ITEMS.registerSimpleBlockItem("jungle_lamp", JUNGLE_LAMP);
+
+    public static final DeferredBlock<SpruceLamp> SPRUCE_LAMP = BLOCKS.register("spruce_lamp", () -> new SpruceLamp(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.5f).lightLevel((state) -> 15)));
+    public static final DeferredItem<BlockItem> SPRUCE_LAMP_ITEM = ITEMS.registerSimpleBlockItem("spruce_lamp", SPRUCE_LAMP);
 
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MOD_TAB = CREATIVE_MODE_TABS.register("mod_tab", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.gaiaslamps"))

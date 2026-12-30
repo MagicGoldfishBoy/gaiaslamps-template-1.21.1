@@ -24,7 +24,8 @@ public class BlockTagDatagen extends BlockTagsProvider {
             GaiasLamps.BIRCH_LAMP.get(),
             GaiasLamps.ACACIA_LAMP.get(),
             GaiasLamps.CHERRY_LAMP.get(),
-            GaiasLamps.JUNGLE_LAMP.get()
+            GaiasLamps.JUNGLE_LAMP.get(),
+            GaiasLamps.SPRUCE_LAMP.get()
         );
 
         this.tag(BlockTags.BAMBOO_PLANTABLE_ON).add(
@@ -32,7 +33,8 @@ public class BlockTagDatagen extends BlockTagsProvider {
             GaiasLamps.BIRCH_LAMP.get(),
             GaiasLamps.ACACIA_LAMP.get(),
             GaiasLamps.CHERRY_LAMP.get(),
-            GaiasLamps.JUNGLE_LAMP.get()
+            GaiasLamps.JUNGLE_LAMP.get(),
+            GaiasLamps.SPRUCE_LAMP.get()
         );
 
         this.tag(BlockTags.DEAD_BUSH_MAY_PLACE_ON).add(
@@ -40,7 +42,8 @@ public class BlockTagDatagen extends BlockTagsProvider {
             GaiasLamps.BIRCH_LAMP.get(),
             GaiasLamps.ACACIA_LAMP.get(),
             GaiasLamps.CHERRY_LAMP.get(),
-            GaiasLamps.JUNGLE_LAMP.get()
+            GaiasLamps.JUNGLE_LAMP.get(),
+            GaiasLamps.SPRUCE_LAMP.get()
         );
     }
     

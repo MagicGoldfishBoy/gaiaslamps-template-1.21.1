@@ -53,6 +53,13 @@ public class RecipeDatagen extends RecipeProvider {
                 .unlockedBy("has_jungle_log", has(Items.JUNGLE_LOG))
                 .unlockedBy("has_torch", has(Items.TORCH))
                 .save(consumer);
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, GaiasLamps.SPRUCE_LAMP_ITEM.get())
+                .requires(Items.SPRUCE_LOG)
+                .requires(Items.TORCH)
+                .unlockedBy("has_spruce_log", has(Items.SPRUCE_LOG))
+                .unlockedBy("has_torch", has(Items.TORCH))
+                .save(consumer);
     }
 
     public static class Runner extends RecipeDatagen {
